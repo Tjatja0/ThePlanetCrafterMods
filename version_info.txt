@@ -5,9 +5,9 @@ Tjatja.theplanetcraftermods.AutoNameStorage=1.0.5
 # Corridors Extended
 Tjatja.theplanetcraftermods.CorridorsExtended=1.0.2
 # Dirt Blocks
-Tjatja.theplanetcraftermods.DirtBlocks=1.0.5
+Tjatja.theplanetcraftermods.DirtBlocks=1.0.6
 # Decor Bundle
-Tjatja.theplanetcraftermods.DecorBundle=1.0.3
+Tjatja.theplanetcraftermods.DecorBundle=1.0.4
 # Carousel
 Tjatja.theplanetcraftermods.Carousel=1.0.2
 # Rocks
