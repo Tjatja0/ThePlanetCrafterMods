@@ -16,3 +16,5 @@ Tjatja.theplanetcraftermods.Rocks=1.0.2
 Tjatja.theplanetcraftermods.AttachAPod=1.0.2
 # Picture Frames
 Tjatja.theplanetcraftermods.PictureFrame=1.0.1
+# testing section
+Tjatja.theplanetcraftermods.PerimeterFence=1.0.0
