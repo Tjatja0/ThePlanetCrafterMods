@@ -74,7 +74,7 @@ For additional options:
 - Find BepInEx\config\Tjatja.theplanetcraftermods.AutoNameStorage.cfg
 - Set the variables
   
-# DirtBlocks / Rocks / Carousel / Decor Bundle
+# DirtBlocks / Rocks / Carousel / Decor Bundle / Perimeter Fence
 
 Tested on:
 V1.618, V2.007
@@ -141,6 +141,9 @@ Curtains:
 
 Equipment Rack
 - Shows up to 9 equip-able items
+  
+Perimeter Fence
+- Links up with other fences and foundations
 
 # Corridors Extended
 Tested on:
